@@ -1,6 +1,5 @@
 package com.mastersoft.assignment.entities
 
-// User.kt
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 

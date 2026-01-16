@@ -4,13 +4,17 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import com.mastersoft.assignment.daos.EmployeeDao
 import com.mastersoft.assignment.daos.UserDao
+import com.mastersoft.assignment.entities.Employee
 import com.mastersoft.assignment.entities.User
 
-@Database(entities = [User::class], version = 1, exportSchema = false)
+@Database(entities = [User::class, Employee::class], version = 1, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
 
     abstract fun userDao(): UserDao
+
+    abstract fun employeeDao(): EmployeeDao
 
     companion object {
         @Volatile
